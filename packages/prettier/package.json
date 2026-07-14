@@ -1,6 +1,6 @@
 {
   "name": "@behive/prettier-config",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Common prettier configs used within behive.",
   "license": "ISC",
   "author": "Miguel Jesus",

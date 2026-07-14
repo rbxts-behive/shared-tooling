@@ -1,6 +1,6 @@
 {
   "name": "@behive/tsconfig",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Common tsconfigs used within behive.",
   "license": "ISC",
   "author": "Miguel Jesus",
