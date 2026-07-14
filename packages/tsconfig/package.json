@@ -13,5 +13,8 @@
   "peerDependencies": {
     "@rbxts/compiler-types": "*",
     "@rbxts/types": "*"
+  },
+  "devDependencies": {
+    "@behive/prettier-config": "^1.0.0"
   }
 }

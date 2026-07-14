@@ -5,7 +5,7 @@ Shared prettier configs used across @behive projects.
 ## Usage
 
 ```sh
-npm install -D @behive/prettier-config prettier
+npm install -D @behive/prettier-config
 ```
 
 Extend the config in your `.prettierrc`:

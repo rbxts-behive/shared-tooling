@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "type": "module",
+  "devDependencies": {
+    "@behive/eslint-config": "workspace:*",
+    "@behive/prettier-config": "workspace:*",
+    "eslint": "^10.7.0"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  }
+}
