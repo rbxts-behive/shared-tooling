@@ -1,0 +1,42 @@
+{
+  "name": "@behive/eslint-config",
+  "version": "1.0.0",
+  "description": "Common eslint configs used within behive.",
+  "license": "ISC",
+  "author": "Miguel Jesus",
+  "type": "module",
+  "exports": {
+    "./node.js": "./node.js",
+    "./roblox-ts.js": "./roblox-ts.js"
+  },
+  "files": [
+    "base.js",
+    "node.js",
+    "roblox-ts.js"
+  ],
+  "peerDependencies": {
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-prettier": "^5.5.0",
+    "eslint-plugin-roblox-ts": "^1.4.0",
+    "eslint-plugin-simple-import-sort": "^13.0.0",
+    "prettier": ">=3.0.0",
+    "typescript": ">=5.2.0 <6.1.0",
+    "typescript-eslint": "^8.64.0"
+  },
+  "peerDependenciesMeta": {
+    "eslint-plugin-roblox-ts": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.7.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.6",
+    "eslint-plugin-roblox-ts": "^1.4.0",
+    "eslint-plugin-simple-import-sort": "^13.0.0",
+    "typescript-eslint": "^8.64.0"
+  }
+}
