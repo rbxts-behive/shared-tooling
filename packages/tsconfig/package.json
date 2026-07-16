@@ -1,19 +1,15 @@
 {
   "name": "@behive/tsconfig",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Common tsconfigs used within behive.",
   "license": "ISC",
   "author": "Miguel Jesus",
   "exports": {
-    "./base.json": "./base.json",
-    "./node.json": "./node.json",
-    "./roblox-ts.json": "./roblox-ts.json"
+    "./base.json": "./configs/base.json",
+    "./node.json": "./configs/node.json",
+    "./roblox-ts.json": "./configs/roblox-ts.json"
   },
-  "files": [
-    "base.json",
-    "node.json",
-    "roblox-ts.json"
-  ],
+  "files": ["configs"],
   "peerDependencies": {
     "@rbxts/compiler-types": "*",
     "@rbxts/types": "*",

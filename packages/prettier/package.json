@@ -1,19 +1,16 @@
 {
   "name": "@behive/prettier-config",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Common prettier configs used within behive.",
   "license": "ISC",
   "author": "Miguel Jesus",
   "type": "module",
   "exports": {
-    "./node.js": "./node.js",
-    "./roblox-ts.js": "./roblox-ts.js"
+    "./base.js": "./configs/base.js",
+    "./node.js": "./configs/node.js",
+    "./roblox-ts.js": "./configs/roblox-ts.js"
   },
-  "files": [
-    "base.js",
-    "node.js",
-    "roblox-ts.js"
-  ],
+  "files": ["configs"],
   "peerDependencies": {
     "prettier": ">=3.0.0"
   }
